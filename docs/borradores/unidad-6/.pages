@@ -1,0 +1,15 @@
+
+nav:
+  - index.md
+  - introduccion-orm-doctrine.md
+  - configuracion-proyecto-base-datos.md
+  - entidades.md
+  - migraciones.md
+  - relaciones-entidades.md
+  - persistencia-repositorios.md
+  - consultas-dql-querybuilder.md
+  - fixtures.md
+  - formularios-validacion.md
+  - actividades-aprendizaje.md
+  - actividades-voluntarias.md
+  - actividades-evaluables.md

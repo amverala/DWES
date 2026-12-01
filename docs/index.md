@@ -43,9 +43,20 @@ En este espacio encontrarás los materiales, actividades, ejemplos, ejercicios y
 -   :material-symfony: **Unidad 5 · Desarrollo de aplicaciones con Symfony**
 
     ---
-    Aprende a desarrollar aplicaciones web profesionales utilizando Symfony, uno de los frameworks PHP más utilizados en entornos empresariales. Conocerás su estructura, el patrón MVC, el sistema de rutas, controladores, plantillas Twig, acceso a bases de datos con Doctrine y las herramientas que facilitan el desarrollo de aplicaciones robustas y mantenibles.
+    Aprende a desarrollar aplicaciones web profesionales utilizando Symfony, uno de los frameworks PHP más utilizados en entornos empresariales. Conocerás su estructura, el patrón MVC, el sistema de rutas, controladores, plantillas Twig, formularios, sesiones y las herramientas que facilitan el desarrollo de aplicaciones robustas y mantenibles.
 
     [Abrir unidad](https://amverala.github.io/DWES/unidad-5/)
+
+-   :material-database-cog: **Unidad 6 · Modelización de datos con Doctrine**
+    { .unidad-pronto style="color:#9e9e9e; pointer-events:none; user-select:none;" }
+
+    ---
+
+    Aprende a trabajar con bases de datos desde Symfony utilizando Doctrine ORM. Crearás entidades y relaciones, mantendrás el esquema con migraciones, cargarás datos de prueba con fixtures y realizarás consultas y operaciones CRUD integradas con formularios y validación.
+    { .unidad-pronto style="color:#9e9e9e; pointer-events:none; user-select:none;" }
+    <!--[Abrir unidad](https://amverala.github.io/DWES/unidad-6/)-->
+    :material-lock: *Disponible próximamente*
+    { .unidad-pronto style="color:#9e9e9e; pointer-events:none; user-select:none;" }
 
 </div>
 
